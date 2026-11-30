@@ -5,7 +5,7 @@ import pytest
 
 from hallboard import keys as k
 
-BACKUP = json.loads((Path(__file__).parent.parent / "backup" / "tk75-backup-20261130-2023.json").read_text())
+BACKUP = json.loads((Path(__file__).parent / "fixtures" / "tk75.json").read_text())
 LAYERS = [BACKUP["keymatrix"][n] for n in ("0", "1", "2")]
 FN = [BACKUP["fn"][n] for n in ("0-0", "1-0")]
 

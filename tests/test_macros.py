@@ -6,7 +6,7 @@ import pytest
 from hallboard import macros as m
 from hallboard.macros import Delay, KeyEvent, Macro, MouseButton, MouseMove
 
-BACKUP = json.loads((Path(__file__).parent.parent / "backup" / "tk75-backup-20261130-2023.json").read_text())
+BACKUP = json.loads((Path(__file__).parent / "fixtures" / "tk75.json").read_text())
 RAW0 = BACKUP["macros"]["0"]
 
 
