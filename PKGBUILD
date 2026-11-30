@@ -24,11 +24,6 @@ build() {
 
 check() {
   cd "$startdir"
-  if [ ! -d backup ]; then
-    echo "No backup/ folder in this checkout: the protocol tests need a keyboard dump, skipping them."
-    QT_QPA_PLATFORM=offscreen python -m pytest -q tests/test_hallboard_app.py tests/test_keys.py tests/test_macros.py
-    return
-  fi
   QT_QPA_PLATFORM=offscreen python -m pytest -q tests
 }
 

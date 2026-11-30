@@ -8,7 +8,7 @@ from pathlib import Path
 
 from hallboard.protocol import Keyboard, checksum
 
-BACKUP = Path(__file__).resolve().parent / "fixtures" / "tk75.json"
+BACKUP = Path(__file__).resolve().parent.parent / "hallboard" / "sample_tk75.json"
 
 _QUERY_KEYS = {143: "usb_version", 128: "rf_version", 174: "mled_version", 173: "oled_version",
                131: "report", 132: "profile", 133: "ledonoff", 134: "debounce", 135: "ledparam",

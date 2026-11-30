@@ -21,5 +21,8 @@ hallboard = "hallboard.__main__:main"
 [tool.setuptools.packages.find]
 include = ["hallboard", "hallboard.*"]
 
+[tool.setuptools.package-data]
+hallboard = ["sample_tk75.json"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

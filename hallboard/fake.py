@@ -34,11 +34,14 @@ _KEY_SLOTS = [p for p in range(128) if any(DEFAULT_MATRIX[4 * p:4 * p + 4])
               and p not in (90, 91, 92, 96, 97, 98)]
 
 
+SAMPLE = Path(__file__).resolve().parent / "sample_tk75.json"  # a real TK75 V5 dump, shipped for --fake
+
+
 def find_backup() -> Path | None:
-    if not BACKUP_DIR.is_dir():
-        return None
-    files = sorted(BACKUP_DIR.glob("*.json"))
-    return files[-1] if files else None
+    files = sorted(BACKUP_DIR.glob("tk75-backup-*.json")) if BACKUP_DIR.is_dir() else []
+    if files:
+        return files[-1]
+    return SAMPLE if SAMPLE.exists() else None
 
 
 def _row(cmd: int, data: dict[int, int] | None = None) -> list[int]:
