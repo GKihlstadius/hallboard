@@ -1,0 +1,3 @@
+# Gamakay TK75 V5 and other Rongyuan ry5088 keyboards (USB 3151:5030): let the logged in user
+# configure them through hidraw without root.
+KERNEL=="hidraw*", ATTRS{idVendor}=="3151", ATTRS{idProduct}=="5030", TAG+="uaccess"

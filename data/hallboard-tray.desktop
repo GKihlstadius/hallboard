@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Hallboard (tray)
+Exec=hallboard --tray
+Icon=input-keyboard
+Terminal=false
+NoDisplay=true
+X-KDE-DBUS-Restricted-Interfaces=org.kde.KWin.ScreenShot2

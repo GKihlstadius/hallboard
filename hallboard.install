@@ -1,0 +1,7 @@
+post_install() {
+  echo "Hallboard: unplug the keyboard and plug it in again so the new udev rule gives you access."
+}
+
+post_upgrade() {
+  post_install
+}

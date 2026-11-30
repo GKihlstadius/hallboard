@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hallboard"
+version = "0.1.0"
+description = "Linux settings app for the Gamakay TK75 V5 magnetic (Hall effect) keyboard"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["PySide6>=6.5", "hidapi", "pillow", "numpy"]
+
+[project.optional-dependencies]
+screen-sync = ["jeepney"]
+test = ["pytest"]
+
+[project.scripts]
+hallboard = "hallboard.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["hallboard", "hallboard.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

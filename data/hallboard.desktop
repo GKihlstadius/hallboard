@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Hallboard
+GenericName=Keyboard settings
+Comment=Configure Gamakay TK75 and other ry5088 magnetic keyboards
+Exec=hallboard
+Icon=input-keyboard
+Terminal=false
+Categories=Settings;HardwareSettings;Utility;
+Keywords=keyboard;gamakay;tk75;magnetic;hall;rgb;macro;
+X-KDE-DBUS-Restricted-Interfaces=org.kde.KWin.ScreenShot2
