@@ -8,3 +8,6 @@ src/
 *.pkg.tar.*
 rea/
 backup/
+tools/cdp.py
+tools/sniff.py
+tools/linuxtest.py

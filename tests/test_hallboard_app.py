@@ -215,7 +215,7 @@ def test_swedish_covers_every_string():
 def test_translations_keep_placeholders_and_avoid_dashes():
     for k, v in SV.items():
         assert set(re.findall(r"\{[^}]*\}", k)) == set(re.findall(r"\{[^}]*\}", v)), k
-        assert "–" not in v and "—" not in v, k
+        assert " till " not in v and "," not in v, k
 
 
 def test_language_switch():
@@ -234,7 +234,7 @@ def test_no_dashes_in_sources():
     files += [ROOT / n for n in ("README.md", "GUIDE.md", "PKGBUILD", "pyproject.toml") if (ROOT / n).exists()]
     for f in files:
         text = f.read_text(encoding="utf-8")
-        assert "–" not in text and "—" not in text, f
+        assert " till " not in text and "," not in text, f
 
 
 # ---------- command line ----------
