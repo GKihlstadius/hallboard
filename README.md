@@ -72,7 +72,7 @@ hallboard light breath rainbow --brightness 3
 | **Macro editor** | Record from the keyboard in the window, add, edit, move and delete key and mouse button events, delays, a fixed interval, repeat count; writes slot 0 and verifies it |
 | **Display** | Load an image or GIF, crop (fit or fill with zoom and position), preview of the exact RGB565 result, write to static layer 1 to 5 or as an animation with progress, clear the screen (with confirmation), sync the clock, screen language, live system info (CPU, temperature, memory, disk, network) |
 | **Lighting** | Main light (effect, colour, rainbow, brightness, speed, direction), per-key colour painter with five picture slots, per-key animation from a GIF, side light |
-| **Light sync** | Experimental. Music spectrum (through `parec`) or screen colours streamed to the keys. The TK75 V5 reports no light sync support, so the keys may not react; stopping restores your lighting |
+| **Light sync** | Music spectrum (through `parec`) or screen colours streamed to the keys. The TK75 V5 claims in its firmware answer that it has no light sync, and the vendor app hides the page for it, but the stream works: tested on the keyboard. Stopping restores your lighting |
 | **Local configuration** | Save everything (all 3 profiles with key maps, DKS/MT/TGL bindings and magnetic switches, both Fn layers, macro, lights, per-key pictures, settings) to a JSON file, load it, choose parts and write them back, export a dated backup |
 | **More** | Firmware versions, language (English or Swedish), light or dark theme, start at login (XDG autostart), tray icon, factory reset with a typed confirmation, about |
 

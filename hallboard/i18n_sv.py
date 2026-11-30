@@ -266,10 +266,8 @@ SV: dict[str, str] = {
         "Tar medelfärgen av skärmens mitt. I KDE Plasma måste Hallboard startas från sin menypost för att få ta "
         "skärmbilder.",
     "What is sent to the keys": "Det som skickas till tangenterna",
-    "Experimental. The keyboard reports light sync support.": "Experimentellt. Tangentbordet säger att det stöder ljussynk.",
-    "Experimental. This keyboard reports no light sync support, so the keys may not react. Stopping the sync puts your light settings back.":
-        "Experimentellt. Tangentbordet säger att det inte stöder ljussynk, så tangenterna reagerar kanske inte. När "
-        "synken stoppas återställs dina ljusinställningar.",
+    "The keys follow the music or the screen while the sync runs. Stopping the sync puts your light settings back.":
+        "Tangenterna följer musiken eller skärmen medan synken körs. När synken stoppas återställs dina ljusinställningar.",
     "Stop music sync": "Stoppa musiksynk", "Stop screen sync": "Stoppa skärmsynk", "Whole screen": "Hela skärmen",
     "Light sync stopped: {err}": "Ljussynken stoppades: {err}", "Stopped. {n} frames were sent.": "Stoppad. {n} bildrutor skickades.",
     "Spectrum": "Spektrum", "Level bar": "Nivåstapel", "Circle": "Cirkel",

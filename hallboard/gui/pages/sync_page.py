@@ -1,4 +1,7 @@
-"""Light sync (experimental): music spectrum or screen colours streamed to the keys."""
+"""Light sync: music spectrum or screen colours streamed to the keys (cmd 15).
+
+The TK75 V5 says no in its 0x8F answer (byte 11), yet the stream works: tested on the real keyboard
+in the static, screen colour and music modes. So the page never gates on that flag."""
 from __future__ import annotations
 
 from PySide6.QtCore import QObject, QRectF, Qt, Signal
@@ -110,11 +113,8 @@ class SyncPage(QWidget):
         self.refresh()
 
     def refresh(self):
-        if self.session.light_sync:
-            self.support.setText(tr("Experimental. The keyboard reports light sync support."))
-        else:
-            self.support.setText(tr("Experimental. This keyboard reports no light sync support, so the keys may "
-                                    "not react. Stopping the sync puts your light settings back."))
+        self.support.setText(tr("The keys follow the music or the screen while the sync runs. Stopping the sync "
+                                "puts your light settings back."))
 
     def _failed(self, msg):
         self.session.error.emit(tr("Light sync stopped: {err}").format(err=msg))

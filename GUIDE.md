@@ -84,7 +84,7 @@ Tangentbordet kan bara spara **ett makro**. Det är en begränsning i tangentbor
 
 - **Skärm**: klicka **Läs in bild eller GIF...**, välj hur bilden ska beskäras och klicka **Skriv till tangentbordet**. Här ställer du också klockan och kan visa datorns CPU och minne på skärmen.
 - **Belysning**: välj effekt, färg, ljusstyrka och hastighet; ändringen syns direkt. Under **Färg per tangent** målar du egna färger på tangenterna och klickar **Skriv och visa**.
-- **Ljussynk** (experimentellt) låter tangenterna följa musiken eller skärmen. TK75 säger själv att den inte stöder det, så det är inte säkert att något händer.
+- **Ljussynk** låter tangenterna följa musiken eller skärmen. Gamakays egen app visar inte den här sidan för TK75, men det fungerar (provat på tangentbordet).
 
 ## 8. Spara dina inställningar
 
